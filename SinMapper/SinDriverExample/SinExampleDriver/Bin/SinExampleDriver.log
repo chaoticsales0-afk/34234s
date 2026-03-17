@@ -1,0 +1,10 @@
+﻿C:\Users\Administrator\source\repos\SinMapper\SinDriverExample\SinExampleDriver\SinExampleDriver.vcxproj(116,5): warning MSB4011: "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.props" cannot be imported again. It was already imported at "C:\Program Files (x86)\Windows Kits\10\build\10.0.26100.0\WindowsDriver.Shared.props (366,3)". This is most likely a build authoring error. This subsequent import will be ignored. 
+C:\Users\Administrator\source\repos\SinMapper\SinDriverExample\SinExampleDriver\SinExampleDriver.vcxproj(184,5): warning MSB4011: "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets" cannot be imported again. It was already imported at "C:\Program Files (x86)\Windows Kits\10\build\10.0.26100.0\WindowsDriver.common.targets (2087,3)". This is most likely a build authoring error. This subsequent import will be ignored. 
+  Building 'SinExampleDriver' with toolset 'WindowsKernelModeDriver10.0' and the 'Universal' target platform.
+  Main.cpp
+  SinExampleDriver.vcxproj -> C:\Users\Administrator\source\repos\SinMapper\SinDriverExample\Output\SinExampleDriver.sys
+  Driver is 'Universal'.
+  Inf2Cat task was skipped as there were no inf files to process
+  
+  DrvCat task was skipped as there was no catalog file to process
+  
